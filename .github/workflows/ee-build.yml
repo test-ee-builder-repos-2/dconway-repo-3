@@ -52,7 +52,7 @@ on:
       ee_image_name:
         description: "Container image name (defaults to repository name)"
         required: false
-        default: "test-ee-builder-repos-2/dconway-ee-4 "
+        default: "test-ee-builder-repos-2/dconway-ee-4"
         type: string
       registry_tls_verify:
         description: "Verify TLS certificates for container registries (true/false)"
